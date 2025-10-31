@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guitar Store</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>"World of Guitars" Store</h1>
+  </header>
+
+  <main>
+    <!-- Section for adding a new guitar -->
+    <section class="add-guitar-section">
+      <h2>Add a New Guitar</h2>
+      <form id="add-guitar-form">
+        <div class="form-group">
+          <label for="name">Brand:</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="category">Category:</label>
+          <input type="text" id="category" required>
+        </div>
+        <div class="form-group">
+          <label for="description">Description:</label>
+          <textarea id="description" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="price">Price:</label>
+          <input type="number" id="price" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label for="image">Image:</label>
+          <input type="text" id="image" required>
+        </div>
+        <button type="submit">Add Guitar</button>
+      </form>
+    </section>
+
+    <!-- Section for displaying the guitar list -->
+    <section class="guitar-list-section">
+      <h2>Guitar Catalog</h2>
+      <div id="guitar-list" class="guitar-grid">
+        <!-- guitar cards will be inserted here by JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 World of Guitars</p>
+  </footer>
+
+  <!-- Edit guitar Modal -->
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2>Edit Guitar</h2>
+      <form id="edit-guitar-form">
+        <input type="hidden" id="edit-guitar-id">
+        <div class="form-group">
+          <label for="edit-name">Brand:</label>
+          <input type="text" id="edit-name" required>
+        </div>
+        <div class="form-group">
+          <label for="edit-category">Category:</label>
+          <input type="text" id="edit-category" required>
+        </div>
+        <div class="form-group">
+          <label for="edit-description">Description:</label>
+          <textarea id="edit-description" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="edit-price">Price:</label>
+          <input type="number" id="edit-price" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label for="edit-image">Image:</label>
+          <input type="text" id="edit-image" required>
+        </div>
+        <button type="submit">Save Changes</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Connect our JavaScript file -->
+  <script src="/app.js"></script>
+</body>
+</html>
